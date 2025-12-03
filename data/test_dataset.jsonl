@@ -1,0 +1,51 @@
+{"text": "купил кофе за 220р в кофейне", "expected": {"sum": 220, "category": "еда", "place": "кофейня"}}
+{"text": "заплатил 1500 за такси яндекс", "expected": {"sum": 1500, "category": "транспорт", "place": "яндекс такси"}}
+{"text": "пообедал в маке на 480 рублей", "expected": {"sum": 480, "category": "еда", "place": "макдоналдс"}}
+{"text": "перевел другу 5000₽", "expected": {"sum": 5000, "category": "другие", "place": null}}
+{"text": "кроссовки nike 12990р", "expected": {"sum": 12990, "category": "одежда", "place": "nike"}}
+{"text": "оплатил интернет 800 рублей", "expected": {"sum": 800, "category": "жилье", "place": null}}
+{"text": "кино в октябре 1200 на двоих", "expected": {"sum": 1200, "category": "развлечения", "place": "октябрь"}}
+{"text": "лекарства в аптеке 2340", "expected": {"sum": 2340, "category": "здоровье", "place": "аптека"}}
+{"text": "шаурма 300р на районе", "expected": {"sum": 300, "category": "еда", "place": null}}
+{"text": "проездной на метро 2500", "expected": {"sum": 2500, "category": "транспорт", "place": "метро"}}
+{"text": "пиво в баре 450р", "expected": {"sum": 450, "category": "еда", "place": "бар"}}
+{"text": "подписка яндекс плюс 199р", "expected": {"sum": 199, "category": "развлечения", "place": "яндекс плюс"}}
+{"text": "продукты в пятерочке на 3200", "expected": {"sum": 3200, "category": "еда", "place": "пятерочка"}}
+{"text": "парикмахерская 1200", "expected": {"sum": 1200, "category": "здоровье", "place": null}}
+{"text": "билет на сапсан 5800р", "expected": {"sum": 5800, "category": "транспорт", "place": "сапсан"}}
+{"text": "заправил машину на 3000 лукойл", "expected": {"sum": 3000, "category": "транспорт", "place": "лукойл"}}
+{"text": "курсы по python 25000", "expected": {"sum": 25000, "category": "образование", "place": null}}
+{"text": "купил цветы 1500р", "expected": {"sum": 1500, "category": "другие", "place": null}}
+{"text": "ужин в тануки 3400", "expected": {"sum": 3400, "category": "еда", "place": "тануки"}}
+{"text": "оплата жкх 7200", "expected": {"sum": 7200, "category": "жилье", "place": null}}
+{"text": "абонемент в фитнес 4500/мес", "expected": {"sum": 4500, "category": "здоровье", "place": null}}
+{"text": "spotify премиум 169р", "expected": {"sum": 169, "category": "развлечения", "place": "spotify"}}
+{"text": "заплатил за телефон 1200", "expected": {"sum": 1200, "category": "жилье", "place": null}}
+{"text": "доставка суши 1850", "expected": {"sum": 1850, "category": "еда", "place": null}}
+{"text": "бензин 2500 на газпромнефть", "expected": {"sum": 2500, "category": "транспорт", "place": "газпромнефть"}}
+{"text": "книга на литрес 499р", "expected": {"sum": 499, "category": "образование", "place": "литрес"}}
+{"text": "вино в красное и белое 2100", "expected": {"sum": 2100, "category": "еда", "place": "красное и белое"}}
+{"text": "такси 680р до дома", "expected": {"sum": 680, "category": "транспорт", "place": null}}
+{"text": "маникюр 2500", "expected": {"sum": 2500, "category": "здоровье", "place": null}}
+{"text": "билеты в театр 8000 на двоих", "expected": {"sum": 8000, "category": "развлечения", "place": null}}
+{"text": "перевод маме 10000", "expected": {"sum": 10000, "category": "другие", "place": null}}
+{"text": "заправка картриджа 900р", "expected": {"sum": 900, "category": "другие", "place": null}}
+{"text": "кофе в starbucks 380", "expected": {"sum": 380, "category": "еда", "place": "starbucks"}}
+{"text": "бургер кинг 550р", "expected": {"sum": 550, "category": "еда", "place": "бургер кинг"}}
+{"text": "оплатил netflix 599", "expected": {"sum": 599, "category": "развлечения", "place": "netflix"}}
+{"text": "штраф гибдд 1500", "expected": {"sum": 1500, "category": "другие", "place": "гибдд"}}
+{"text": "пополнил тройку на 1000", "expected": {"sum": 1000, "category": "транспорт", "place": "тройка"}}
+{"text": "купил наушники за 8900 в мвидео", "expected": {"sum": 8900, "category": "развлечения", "place": "мвидео"}}
+{"text": "ветеринар кошке 4200", "expected": {"sum": 4200, "category": "здоровье", "place": null}}
+{"text": "обед в кfc 420", "expected": {"sum": 420, "category": "еда", "place": "kfc"}}
+{"text": "аренда самоката 320р", "expected": {"sum": 320, "category": "транспорт", "place": null}}
+{"text": "донат стримеру 1000р", "expected": {"sum": 1000, "category": "развлечения", "place": null}}
+{"text": "масло в машину 2800", "expected": {"sum": 2800, "category": "транспорт", "place": null}}
+{"text": "зубной врач 15000", "expected": {"sum": 15000, "category": "здоровье", "place": null}}
+{"text": "доставка озон 0 (бесплатно), но товар 5670", "expected": {"sum": 5670, "category": "другие", "place": "озон"}}
+{"text": "пятница пицца 1290", "expected": {"sum": 1290, "category": "еда", "place": "пятница"}}
+{"text": "перевел себе на тиньк 30000", "expected": {"sum": 30000, "category": "другие", "place": "тинькофф"}}
+{"text": "купил билет на концерт 5000р", "expected": {"sum": 5000, "category": "развлечения", "place": null}}
+{"text": "кафе с друзьями 4200 на всех", "expected": {"sum": 4200, "category": "еда", "place": null}}
+{"text": "оплата за садик 28000", "expected": {"sum": 28000, "category": "образование", "place": null}}
+{"text": "шиномонтаж 4000", "expected": {"sum": 4000, "category": "транспорт", "place": null}}
